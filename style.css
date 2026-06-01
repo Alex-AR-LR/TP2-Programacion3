@@ -139,6 +139,13 @@ main {
   margin: 0 auto;
 }
 
+.menu-section__title {
+  font-family: "Outfit", sans-serif;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
 .btn {
   font-family: "Outfit", sans-serif;
   border-radius: var(--radius-sm);
