@@ -4,50 +4,72 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Listado - Merienda Club Gourmet</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <div>
-        <a href="index.html" class="logo">
-          <span>☕</span> Merienda<span>Club</span>
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__logo" id="main-logo">
+          <span>☕</span> Merienda<span class="header__logo-highlight"
+            >Club</span
+          >
         </a>
-        <nav>
-          <a href="index.html">Inicio</a>
-          <a href="destacados.html">Destacados</a>
-          <a href="listado.html">Listado Completo</a>
+        <nav class="header__nav" id="navbar">
+          <a href="index.html" class="header__nav-link" id="nav-home">Inicio</a>
+          <a href="destacados.html" class="header__nav-link" id="nav-featured"
+            >Destacados</a
+          >
+          <a
+            href="listado.html"
+            class="header__nav-link header__nav-link--active"
+            id="nav-list"
+            >Listado Completo</a
+          >
         </nav>
       </div>
     </header>
 
     <main>
-      <section>
-        <h1>Nuestra carta Completa</h1>
-        <p>
+      <section class="hero" id="list-banner">
+        <h1 class="hero__title">Nuestra carta Completa</h1>
+        <p class="hero__description">
           Explora cada una de nuestras creaciones artesanales. Filtra de acuerdo
           a tus preferencias de la tarde: ¿dulce tentación o placer salado?
         </p>
       </section>
 
-      <section>
-        <div>
-          <button>✨ Mostrar Todo</button>
-          <button>🍩 Solo Dulce</button>
-          <button>🥨 Solo Salado</button>
+      <section id="filtering-section">
+        <div class="filters" id="filter-buttons-wrapper">
+          <button
+            class="btn btn--filter btn--filter--active"
+            id="btn-filter-all"
+          >
+            ✨ Mostrar Todo
+          </button>
+          <button class="btn btn--filter" id="btn-filter-sweet">
+            🍩 Solo Dulce
+          </button>
+          <button class="btn btn--filter" id="btn-filter-savory">
+            🥨 Solo Salado
+          </button>
         </div>
       </section>
 
-      <div>
+      <div class="cards-grid" id="filtered-items-container">
         <!-- Se carga mediante js -->
       </div>
     </main>
 
-    <footer>
-      <div>
+    <footer class="footer">
+      <div class="footer__credits">
         <p>&copy; 2026 Merienda Club. Todos los derechos reservados.</p>
-        <p>Diseñado con pasión • <a href="index.html">Volver al inicio</a></p>
+        <p>
+          Diseñado con pasión •
+          <a href="index.html" class="footer__link">Volver al inicio</a>
+        </p>
       </div>
     </footer>
 
-    <script src="listado.html"></script>
+    <script src="listado.js"></script>
   </body>
 </html>
